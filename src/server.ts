@@ -14,6 +14,9 @@ const openMeteo = createOpenMeteoProviders({
 const { yoga } = createApp({
   config,
   store,
+  geocoder: openMeteo.geocoder,
+  forecastProvider: openMeteo.forecast,
+  marineProvider: openMeteo.marine,
 });
 
 const server = http.createServer(yoga);
