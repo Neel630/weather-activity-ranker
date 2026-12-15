@@ -1,11 +1,22 @@
+import { parseLocationQuery } from "../domain/location/locationQuery.js";
+import type { GraphQLContext } from "./context.js";
+import { toGraphQLError } from "./errors.js";
+import { presentRankings } from "./presenters.js";
+
+/** Thin on purpose: parse -> call the use case -> present. No business logic here. */
 export const resolvers = {
   Query: {
-    activity: () => "Favourable activity is outdoor sightseeing!",
-    getLocation: () => ({
-      id: "1",
-      name: "New York",
-      latitude: 40.7128,
-      longitude: -74.006,
-    }),
+    async activityRankings(
+      _parent: unknown,
+      args: { city: string; countryCode?: string | null },
+      ctx: GraphQLContext,
+    ) {
+      try {
+        const query = parseLocationQuery(args);
+        return presentRankings(await ctx.rankActivities.execute(query));
+      } catch (error) {
+        throw toGraphQLError(error);
+      }
+    },
   },
 };
