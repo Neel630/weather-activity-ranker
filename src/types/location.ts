@@ -15,12 +15,12 @@ export interface GeoPlace extends Coordinates {
   elevation: number | null;
 }
 
-/** A place we've stored. `lastRequestedAt` (epoch ms) */
+/** A place we've stored. `lastRequestedAt` (epoch ms) drives which places the background job keeps warm. */
 export interface Location extends GeoPlace {
   lastRequestedAt: number;
 }
 
-/** What a caller asks for*/
+/** What a caller asks for: free text plus an optional ISO 3166-1 alpha-2 hint. */
 export interface LocationQuery {
   city: string;
   countryCode?: string;
