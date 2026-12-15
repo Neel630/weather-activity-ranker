@@ -35,7 +35,7 @@ export interface StoredMarineDay extends MarineDay {
  * NOT_COASTAL - we asked and there is none (inland).
  * UNAVAILABLE - we couldn't find out (upstream failing, nothing cached).
  */
-export type MarineStatus = 'AVAILABLE' | 'NOT_COASTAL' | 'UNAVAILABLE';
+export type MarineStatus = "AVAILABLE" | "NOT_COASTAL" | "UNAVAILABLE";
 
 /** What a marine provider returns: rows, or an explicit "no ocean data here". */
 export type MarineForecast =

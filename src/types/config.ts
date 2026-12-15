@@ -24,7 +24,3 @@ export type WindowConfig = Pick<
   Config,
   "days" | "forecastTtlMs" | "marineTtlMs"
 >;
-export type HotRefreshConfig = Pick<
-  Config,
-  "days" | "hotLocationWindowMs" | "backgroundSpacingMs"
->;

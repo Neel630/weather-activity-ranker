@@ -1,9 +1,9 @@
-import { ACTIVITIES } from '../types/index.js';
+import { ACTIVITIES } from "../types/index.js";
 
 // The Activity enum is generated from ACTIVITIES, so the schema can't drift from the domain.
 export const typeDefs = /* GraphQL */ `
   enum Activity {
-    ${ACTIVITIES.join('\n    ')}
+    ${ACTIVITIES.join("\n    ")}
   }
 
   type Location {

@@ -1,7 +1,12 @@
-import type { ForecastDay, MarineDay, MarineStatus } from './weather.js';
+import type { ForecastDay, MarineDay, MarineStatus } from "./weather.js";
 
 /** Adding an activity starts here (see README "Extending"). */
-export const ACTIVITIES = ['SKIING', 'SURFING', 'OUTDOOR_SIGHTSEEING', 'INDOOR_SIGHTSEEING'] as const;
+export const ACTIVITIES = [
+  "SKIING",
+  "SURFING",
+  "OUTDOOR_SIGHTSEEING",
+  "INDOOR_SIGHTSEEING",
+] as const;
 export type Activity = (typeof ACTIVITIES)[number];
 
 /** What a scorer sees about one day. */

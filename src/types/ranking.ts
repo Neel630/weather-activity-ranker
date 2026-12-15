@@ -1,6 +1,6 @@
-import type { Location } from './location.js';
-import type { ActivityRanking } from './scoring.js';
-import type { WindowDay } from './window.js';
+import type { Location } from "./location.js";
+import type { ActivityRanking } from "./scoring.js";
+import type { WindowDay } from "./window.js";
 
 /** The use case's answer: rankings plus the stored facts and data quality behind them. */
 export interface ActivityRankingsResult {

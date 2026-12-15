@@ -1,4 +1,3 @@
-
 // Open-Meteo's response shapes. These never leave this folder: normalizers translate them to domain types.
 export type Series = (number | null)[] | undefined;
 

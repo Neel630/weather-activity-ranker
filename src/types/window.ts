@@ -1,6 +1,6 @@
-import type { Location } from './location.js';
-import type { MarineStatus } from './weather.js';
-import type { StoredForecastDay, StoredMarineDay } from './weather.js';
+import type { Location } from "./location.js";
+import type { MarineStatus } from "./weather.js";
+import type { StoredForecastDay, StoredMarineDay } from "./weather.js";
 
 export interface WindowDay {
   date: string;

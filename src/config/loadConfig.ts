@@ -10,6 +10,7 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): Config {
     port: num(env.PORT, 4000),
     databaseUrl: env.DATABASE_URL ?? "sqlite:./data/weather.db",
     days: 7,
+
     // Open-Meteo models update about hourly, but 7-day outlooks move slowly: 3h is plenty.
     forecastTtlMs: num(env.FORECAST_TTL_MIN, 180) * MIN,
     marineTtlMs: num(env.MARINE_TTL_MIN, 360) * MIN,
