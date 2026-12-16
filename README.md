@@ -10,7 +10,7 @@ How I got here (open questions, assumptions, what I cut): **[WORKLOG.md](WORKLOG
 
 ```bash
 npm install            # Node >= 20 (.nvmrc says 22)
-npm test               # 65 tests, no network needed (Open-Meteo is faked)
+npm test               # tests, no network needed (Open-Meteo is faked)
 npm run dev            # http://localhost:4000/graphql (GraphiQL in the browser), restarts on change
 ```
 
